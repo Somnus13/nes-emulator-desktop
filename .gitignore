@@ -1,0 +1,9 @@
+build*/
+dist/
+__pycache__/
+.DS_Store
+*.sav
+*.sav.tmp
+key-bindings.cfg
+*.nes
+!test-rom/adv-test.nes
